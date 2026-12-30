@@ -1,0 +1,7 @@
+from utilidadecev import moedaa
+from utilidadecev import dado
+
+preço = dado.leiaDinheiro('Digite o preço: R$ ')
+moedaa.resumo(preço,30,50)
+
+#help(uteis.metade)
